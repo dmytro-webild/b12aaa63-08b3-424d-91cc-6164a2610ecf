@@ -60,7 +60,6 @@ export default function LandingPage() {
           ]}
           autoplayDelay={4000}
           showDimOverlay={true}
-          dimOverlayClassName="bg-black/40"
         />
       </div>
 
@@ -171,8 +170,8 @@ export default function LandingPage() {
           text="Biz bilan bog'lanib qo'ying! Dilkhush Restoranda sizni kutamiz. Telfoniga qo'ng'iroq qiling yoki vizitga kelb atingiz."
           animationType="entrance-slide"
           buttons={[
-            { text: "Telefon: +998 67 226 30 03", href: "tel:+998672263003" },
-            { text: "Xarita Ko'ring", href: "https://maps.google.com/?q=Guliston+Sirdaryo" }
+            { text: "Buyurtma Uchun Chaqiring", href: "tel:+998672263003" },
+            { text: "Xarita Ko'Ring", href: "https://maps.google.com/?q=Guliston+Sirdaryo" }
           ]}
           background={{ variant: "plain" }}
           useInvertedBackground={false}
