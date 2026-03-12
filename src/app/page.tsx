@@ -60,6 +60,7 @@ export default function LandingPage() {
           ]}
           autoplayDelay={4000}
           showDimOverlay={true}
+          dimOverlayClassName="bg-black/40"
         />
       </div>
 
